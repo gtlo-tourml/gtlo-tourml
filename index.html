@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M7 GORONTALO - Tournament Portal</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="hero-section">
+        <div class="overlay"></div>
+        <header class="main-header">
+            <h1 class="glitch-text">M7 GORONTALO</h1>
+            <p class="subtitle">MOBILE LEGENDS CHAMPIONSHIP 2026</p>
+        </header>
+
+        <div id="admin-indicator" class="admin-badge-home" style="display: none;">
+    MODE PANITIA AKTIF
+</div>
+
+        <div class="menu-grid">
+            <a href="32besar.html" class="menu-card menu-link">
+                <div class="card-content">
+                    <div class="card-icon">01</div>
+                    <div class="card-info">
+                        <h3>FASE GRUP</h3>
+                        <p>Top 32 Teams - Group Stage</p>
+                    </div>
+                    <div class="status-tag live">LIVE</div>
+                </div>
+            </a>
+
+            <a href="#" class="menu-card menu-link disabled">
+                <div class="card-content">
+                    <div class="card-icon">02</div>
+                    <div class="card-info">
+                        <h3>16 BESAR</h3>
+                        <p>Knockout Stage (BO3)</p>
+                    </div>
+                    <div class="status-tag upcoming">SOON</div>
+                </div>
+            </a>
+
+            <a href="#" class="menu-card menu-link disabled">
+                <div class="card-content">
+                    <div class="card-icon">03</div>
+                    <div class="card-info">
+                        <h3>8 BESAR</h3>
+                        <p>Playoffs & Grand Final</p>
+                    </div>
+                    <div class="status-tag upcoming">SOON</div>
+                </div>
+            </a>
+        </div>
+
+        <footer class="home-footer">
+            <p>&copy; 2026 M7 Gorontalo. All Rights Reserved.</p>
+        </footer>
+    </div>
+
+    <script>
+        const urlParams = new URLSearchParams(window.location.search);
+        const role = urlParams.get('role');
+        if (role === 'panitiaM7') {
+            document.getElementById('admin-indicator').style.display = 'block';
+            document.querySelectorAll('.menu-link').forEach(link => {
+                const currentHref = link.getAttribute('href');
+                if (currentHref !== '#') {
+                    link.href = currentHref + '?role=panitiaM7';
+                }
+            });
+        }
+    </script>
+</body>
+</html>

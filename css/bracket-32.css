@@ -1,0 +1,257 @@
+#bracket32-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+    padding: 20px;
+}
+
+.group-card {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+}
+
+.group-header {
+    background: #3b82f6;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.group-table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #f8fafc;
+}
+
+.group-table th {
+    background: #0f172a;
+    font-size: 12px;
+    padding: 10px;
+    text-align: left;
+}
+
+.group-table td {
+    padding: 8px;
+    border-bottom: 1px solid #334155;
+}
+
+.group-table input[type="text"] {
+    background: transparent;
+    border: none;
+    color: white;
+    width: 100%;
+    outline: none;
+}
+
+.score-input {
+    width: 45px;
+    background: #0f172a;
+    border: 1px solid #475569;
+    color: #f8fafc;
+    text-align: center;
+    border-radius: 4px;
+}
+
+.score-input.pts {
+    border-color: #3b82f6;
+    color: #3b82f6;
+    font-weight: bold;
+}
+
+/* Warna Baris Klasemen */
+.color-win {
+    background-color: rgba(34, 197, 94, 0.2) !important; /* Hijau Transparan */
+    border-left: 4px solid #22c55e;
+}
+
+.color-lose {
+    background-color: rgba(239, 68, 68, 0.2) !important; /* Merah Transparan */
+    border-left: 4px solid #ef4444;
+}
+
+.color-draw {
+    background-color: rgba(148, 163, 184, 0.2) !important; /* Abu-abu Transparan */
+    border-left: 4px solid #94a3b8;
+}
+
+/* Perbaikan Input Nama agar tidak tertutup warna */
+.group-table input[type="text"] {
+    background: transparent;
+    border: none;
+    color: white;
+    width: 100%;
+    padding: 10px;
+    font-weight: 500;
+}
+
+.group-table td {
+    padding: 0; /* Agar input mengisi penuh sel */
+}
+
+.score-input.pts {
+    border-radius: 0;
+    border: none;
+    background: rgba(0,0,0,0.3);
+    height: 40px;
+    width: 60px;
+}
+
+/* css/bracket-32.css */
+#bracket32-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 25px;
+    padding: 20px;
+}
+
+.group-card {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.group-header {
+    background: #2563eb;
+    padding: 12px;
+    text-align: center;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.group-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.group-table th {
+    background: #0f172a;
+    padding: 8px;
+    font-size: 11px;
+    color: #94a3b8;
+}
+
+.group-table td {
+    border-bottom: 1px solid #334155;
+}
+
+/* Warna Baris Berdasarkan Status */
+.color-win { background-color: rgba(34, 197, 94, 0.25) !important; }
+.color-lose { background-color: rgba(239, 68, 68, 0.25) !important; }
+.color-draw { background-color: rgba(148, 163, 184, 0.3) !important; }
+
+/* Styling Input */
+.group-table input {
+    background: transparent;
+    border: none;
+    color: white;
+    padding: 12px;
+    width: 100%;
+    outline: none;
+}
+
+.score-input.pts {
+    text-align: center;
+    font-weight: bold;
+    background: rgba(0,0,0,0.2);
+}
+
+.group-table tr:hover {
+    background: rgba(255,255,255,0.05);
+}
+
+/* css/bracket-32.css */
+#bracket32-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.group-card {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.group-header {
+    background: #2563eb;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.group-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.group-table th {
+    background: #0f172a;
+    padding: 8px;
+    font-size: 10px;
+    color: #94a3b8;
+    text-transform: uppercase;
+}
+
+/* KELAS WARNA LOGIKA */
+.color-win { background-color: rgba(34, 197, 94, 0.2) !important; }  /* Hijau */
+.color-lose { background-color: rgba(239, 68, 68, 0.2) !important; } /* Merah */
+.color-draw { background-color: rgba(148, 163, 184, 0.3) !important; } /* Abu-abu (Poin Sama) */
+
+.group-table input {
+    background: transparent;
+    border: none;
+    color: white;
+    padding: 10px;
+    width: 100%;
+    outline: none;
+}
+
+.score-input.pts {
+    text-align: center;
+    font-weight: bold;
+    background: rgba(0,0,0,0.1);
+}
+
+/* css/bracket-32.css */
+
+.main-scroll-container {
+    width: 100%;
+    overflow-x: auto;
+    /* Tambahkan padding bawah yang besar (misal 150px) */
+    padding-bottom: 150px !important; 
+    min-height: 100vh;
+}
+
+#bracket32-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 25px;
+    padding: 20px;
+    /* Pastikan margin bawah juga tersedia */
+    margin-bottom: 50px;
+}
+
+/* css/bracket-32.css */
+
+.main-scroll-container {
+    width: 100%;
+    min-height: 100vh;
+    padding-bottom: 200px !important; /* Ruang kosong yang luas di bawah */
+}
+
+#bracket32-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 25px;
+    padding: 20px;
+}
